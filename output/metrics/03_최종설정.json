@@ -1,7 +1,7 @@
 {
   "model": "LightGBM",
   "params": {
-    "n_estimators": 4281,
+    "n_estimators": 3000,
     "learning_rate": 0.03,
     "num_leaves": 63,
     "min_child_samples": 50,
@@ -41,5 +41,5 @@
     "수요_lag336",
     "수요_D2_D8_같은시각평균"
   ],
-  "valid_2024_MAPE": 2.3776
+  "valid_2024_MAPE": 2.3863
 }
