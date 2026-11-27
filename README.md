@@ -48,6 +48,8 @@ power_common.py     데이터 불러오기·결측 보간·달력 변수 (노트
 02_EDA.ipynb        탐색적 분석 (RQ1)
 03_모델링.ipynb     모델 비교 (RQ2)
 04_평가_해석.ipynb  테스트 평가, 변수 중요도, 구간별 오차 (RQ2~4)
+05_기존연구조건_비교.ipynb  기존 연구와 같은 입력 조건으로 바꿔 본 참고 실험
+06_기상도시_민감도.ipynb  기상 도시 구성을 바꿨을 때 성능 변화 (참고 실험)
 output/figures/     그래프
 output/metrics/     결과표 (CSV)
 report/             보고서·발표자료
