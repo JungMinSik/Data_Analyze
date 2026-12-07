@@ -2,3 +2,6 @@
 .env
 __pycache__/
 .ipynb_checkpoints/
+
+# 교수님 배포 자료 — 공개 저장소에 올리지 않음(로컬에만 보관)
+docs/

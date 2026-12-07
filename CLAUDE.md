@@ -18,7 +18,8 @@ Claude Code가 이 폴더에서 작업할 때 먼저 읽는다. 진행 기록은
 - Python: `~/anaconda3/python.exe` (시스템 Python에는 pandas 없음). 공휴일은 `holidays` 패키지(없으면 `pip install holidays`).
 - **인증키는 `.env`에만** 둔다(`.gitignore` 등록됨). 코드·노트북·문서에 키를 쓰지 않는다.
 - 데이터 출처: 한국전력거래소(공공데이터포털 15065266), 기상청 ASOS(공공데이터포털 15057210). 새 데이터는 제공기관을 `진행상황.md`에 기록.
-- `data/raw/`, `data/processed/`는 GitHub 제외(`.gitignore`). 재현 방법은 README, 데이터는 zip 제출본에만 포함.
+- `data/raw/`, `data/processed/`는 GitHub에 포함(12/7 추가). zip 제출본에는 용량 때문에 `data/raw/asos/`만 뺀다.
+- `docs/`(교수님 배포 자료)는 공개 저장소에 올리지 않는다(`.gitignore`, 로컬에만 보관).
 - GitHub 저장소는 제출 전까지 Private. 제출일(12/7) 23시 전에 Public 전환을 먼저 알린다.
 
 ## 예측 설정 (누수 방지 — 반드시 지킨다)
