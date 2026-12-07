@@ -2,7 +2,3 @@
 .env
 __pycache__/
 .ipynb_checkpoints/
-
-# 데이터 — 용량이 커서 GitHub 제외(재현 방법은 README, zip 제출본에는 포함)
-data/raw/
-data/processed/
